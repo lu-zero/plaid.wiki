@@ -1,4 +1,3 @@
-
 > Plaid is in development, this document uses task-list notation to mark what is already implemented and what is not.
 
 # Plaid, because you like different patchworks
@@ -17,7 +16,7 @@ Its core functionality are pretty similar to the more mature [patchwork](http://
 ### Patch support
 - [x] Track patch updates using `--in-reply-to` within the ml thread
 - [ ] Name-tag-content heuristics
-  - [ ] Update the patch status tracking ml updates not using --in-reply-to
+  - [ ] Update the patch status tracking ml updates not using `--in-reply-to`
   - [ ] Update the patch status using a secondary commit ml
   - [ ] Update the patch status using git hooks
 - [ ] Support branch-targets (expressed using brackets notation `[release/11]`)
@@ -44,6 +43,6 @@ Its core functionality are pretty similar to the more mature [patchwork](http://
 - [x] User management
 
 ## Git Integration
-- [ ] Patch (serie) applicability to the target tree
+- [ ] Patch (series) applicability to the target tree
 - [ ] Git metadata parsing (renames and deletion highlights)
 - [ ] Continuous Integration/testing support
